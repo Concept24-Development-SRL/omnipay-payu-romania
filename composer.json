@@ -1,0 +1,24 @@
+{
+    "name": "concept24/omnipay-payu-romania",
+    "type": "library",
+    "description": "PayU Romnania driver for the Omnipay payment processing library",
+    "keywords": [
+        "gateway",
+        "merchant",
+        "omnipay",
+        "pay",
+        "payment",
+        "payu",
+        "payu-russia",
+        "payu-romnania",
+        "purchase"
+    ],
+    "license": "MIT",
+    "autoload": {
+        "psr-4": { "Omnipay\\PayU\\" : "src/" }
+    },
+    "require": {
+        "omnipay/common": "~3.0",
+        "php-http/guzzle7-adapter": "*"
+    }
+}
