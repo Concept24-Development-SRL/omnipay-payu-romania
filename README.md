@@ -80,3 +80,4 @@ If you are having general issues with Omnipay, we suggest posting on
 If you want to keep up to date with release anouncements, discuss ideas for the project,
 or ask more detailed questions, there is also a [mailing list](https://groups.google.com/forum/#!forum/omnipay) which
 you can subscribe to.
+
